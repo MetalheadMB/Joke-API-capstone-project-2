@@ -1,0 +1,94 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(
+    -45deg,
+    #1d2671,
+    #c33764,
+    #4facfe,
+    #00f2fe
+  );
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+/* Joke box */
+#bleh {
+  width:70%;
+  height: 120px;
+  font-size: 16px;
+  padding: 10px;
+  margin-bottom: 5px;
+  margin-top: 20px;
+  resize: none;
+  background-color: rgba(241, 90, 15, 0.482)
+}
+
+/* Form container */
+form {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  max-width: 500px;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Inputs & selects */
+select,
+input[type="number"] {
+  width: 80%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+/* Multiple select height */
+select[multiple] {
+  height: 100px;
+}
+
+/* Checkbox spacing */
+input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+/* Button */
+button {
+  margin-top: 20px;
+  padding: 10px;
+  width: 100%;
+  font-size: 16px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #357abd;
+}

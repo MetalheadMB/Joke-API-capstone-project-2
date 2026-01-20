@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Capstone Project</title>
+
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="/main.css" />
+</head>
+
+<body>
+   <textarea name="joke" id="bleh"><%=content%></textarea>
+
+   <form action="/joke" method="GET">
+
+  <!-- Categories -->
+  <label>Categories</label>
+  <select name="category" multiple>
+    <option value="Programming">Programming</option>
+    <option value="Misc">Misc</option>
+    <option value="Pun">Pun</option>
+    <option value="Dark">Dark</option>
+  </select>
+
+  <!-- Joke type -->
+  <label>Joke Type</label>
+  <select name="type">
+    <option value="">Any</option>
+    <option value="single">Single</option>
+    <option value="twopart">Two Part</option>
+  </select>
+
+  <!-- Language -->
+  <label>Language</label>
+  <select id = "lang" name="lang">
+    <option value="en">English</option>
+    <option value="ru">Russian</option>
+    <option value="de">German</option>
+  </select>
+
+  <!-- Amount -->
+  <label>Amount</label>
+  <input type="number" name="amount" min="1" max="10" value="1" />
+
+  <!-- Blacklist -->
+  <label>Blacklist</label><br />
+  <input type="checkbox" name="blacklistFlags" value="nsfw"> NSFW
+  <input type="checkbox" name="blacklistFlags" value="sexist"> Sexist
+  <input type="checkbox" name="blacklistFlags" value="racist"> Racist
+
+  <br><br>
+  <button type="submit">Get Joke</button>
+</form>
+
+</body>
+</html>
